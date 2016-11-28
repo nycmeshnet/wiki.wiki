@@ -1,0 +1,9 @@
+*Hardware
+*Software
+*Mapping
+*Spectrum
+*Chipsets
+*Data
+*Infrastructure
+*Community
+*Organization
